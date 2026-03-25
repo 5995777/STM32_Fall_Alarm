@@ -1,0 +1,15 @@
+# Keil build files
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.lnp
+*.axf
+*.htm
+*.build_log.htm
+*.dep
+*.iex
+*.map
+*.uvguix.*
+*.bak
